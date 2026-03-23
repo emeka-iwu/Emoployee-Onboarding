@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list parent="" relationship="" sys_domain="global" table="cmdb_ci_computer" version="2" view="computer">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>name</element>
+            <list_id display_value="cmdb_ci_computer" element="NULL" name="cmdb_ci_computer" parent="NULL" relationship="NULL" sys_domain="global" view="aba6087153333e90c90650c0a0490e4f">98b60c7153333e90c90650c0a0490e72</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-23 13:55:12</sys_created_on>
+            <sys_id>58b60c7153333e90c90650c0a0490e73</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-23 13:55:12</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>manufacturer</element>
+            <list_id display_value="cmdb_ci_computer" element="NULL" name="cmdb_ci_computer" parent="NULL" relationship="NULL" sys_domain="global" view="aba6087153333e90c90650c0a0490e4f">98b60c7153333e90c90650c0a0490e72</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>1</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-23 13:55:12</sys_created_on>
+            <sys_id>dcb60c7153333e90c90650c0a0490e73</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-23 13:55:12</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>os</element>
+            <list_id display_value="cmdb_ci_computer" element="NULL" name="cmdb_ci_computer" parent="NULL" relationship="NULL" sys_domain="global" view="aba6087153333e90c90650c0a0490e4f">98b60c7153333e90c90650c0a0490e72</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>2</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-23 13:55:12</sys_created_on>
+            <sys_id>54b60c7153333e90c90650c0a0490e74</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-23 13:55:12</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>cpu_speed</element>
+            <list_id display_value="cmdb_ci_computer" element="NULL" name="cmdb_ci_computer" parent="NULL" relationship="NULL" sys_domain="global" view="aba6087153333e90c90650c0a0490e4f">98b60c7153333e90c90650c0a0490e72</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>3</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-23 13:55:12</sys_created_on>
+            <sys_id>d8b60c7153333e90c90650c0a0490e74</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-23 13:55:12</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>cmdb_ci_computer</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-23 13:55:12</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>98b60c7153333e90c90650c0a0490e72</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>cmdb_ci_computer</sys_name>
+            <sys_package display_value="Employee Onboarding" source="x_1902803_employ_0">aaf057415373f690c90650c0a0490edc</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Employee Onboarding">aaf057415373f690c90650c0a0490edc</sys_scope>
+            <sys_update_name>sys_ui_list_cmdb_ci_computer_computer</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-23 13:55:12</sys_updated_on>
+            <sys_user/>
+            <view display_value="Computer" name="computer">aba6087153333e90c90650c0a0490e4f</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+</record_update>

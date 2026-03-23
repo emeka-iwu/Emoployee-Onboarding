@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="b6e25f455373f690c90650c0a0490e06" extends="task" label="Employee Onboarding" max_length="40" name="x_1902803_employ_0_employee_onboarding" type="collection">
+        <element label="Department" mandatory="true" max_length="40" name="department" reference="cmn_department" type="reference"/>
+        <element label="AD Username" max_length="40" name="ad_username" type="string"/>
+        <element label="Computer" mandatory="true" max_length="32" name="computer" reference="cmdb_ci_computer" reference_qual="assigned_toISEMPTY" reference_qual_condition="assigned_toISEMPTY" type="reference"/>
+        <element label="Start date" mandatory="true" max_length="255" name="start_date" type="glide_date"/>
+        <element label="First Name" mandatory="true" max_length="40" name="first_name" type="string"/>
+        <element label="New User" max_length="32" name="new_user" reference="sys_user" type="reference"/>
+        <element label="Last Name" mandatory="true" max_length="40" name="last_name" type="string"/>
+        <element label="Job title" mandatory="true" max_length="40" name="job_title" type="string"/>
+        <element label="Personal Email" mandatory="true" max_length="40" name="personal_email" type="string"/>
+    </element>
+</database>
